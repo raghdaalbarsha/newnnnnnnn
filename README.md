@@ -7,8 +7,9 @@
 - Item 2
 - Item 3
 ------------
-![Alt Text](https://example.com/image.jpg) 
-------------
+![Alt Text](https://th.bing.com/th/id/R.1515a06ed55d422c74a403d8dbc89693?rik=YHtuJpY3ZPVFew&pid=ImgRaw&r=0)  
+
+-----------
 1. First item
 2. Second item
 3. Third item
