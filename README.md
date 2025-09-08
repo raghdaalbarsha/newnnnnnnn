@@ -1,6 +1,6 @@
 # newnnnnnnn
 
- nfghnfthtfh
+   ------------
 
 # Heading 1
 ## Heading 2
@@ -20,7 +20,9 @@
 
    > This is a blockquote.
 
-   ------------
+*Italic* or _Italic_
+**Bold** or __Bold__
+***Bold and Italic***
    
 
 
