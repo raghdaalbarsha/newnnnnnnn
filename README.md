@@ -7,7 +7,7 @@
 - Item 2
 - Item 3
 ------------
-![Alt Text](https://th.bing.com/th/id/R.1515a06ed55d422c74a403d8dbc89693?rik=YHtuJpY3ZPVFew&pid=ImgRaw&r=0)  
+![Alt Text](https://cdn.britannica.com/87/95387-004-63854D5B/process-self-pollination-angiosperm.jpg)  
 
 -----------
 1. First item
