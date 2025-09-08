@@ -7,13 +7,15 @@
 - Item 2
 - Item 3
 ------------
+![Alt Text](https://example.com/image.jpg) 
+------------
 1. First item
 2. Second item
 3. Third item
 
    [Link Text](https://example.com)
 
-![Alt Text](https://example.com/image.jpg)
+
 
    > This is a blockquote.
 
